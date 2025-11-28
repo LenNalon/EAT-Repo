@@ -1,0 +1,29 @@
+# MQL5 .gitignore
+
+# Ignore compiled files
+*.ex5
+*.ex4
+
+# Ignore MetaTrader logs
+*.log
+
+# Ignore cache and temporary files
+*.tmp
+*.cache
+
+# Ignore tester reports and optimization results
+*.htm
+*.xml
+*.csv
+
+# Ignore backups
+*.bak
+
+# Ignore platform-specific folders
+/Profiles/
+/Tester/
+/MQL5/Logs/
+/MQL5/Files/
+/MQL5/Images/
+/MQL5/Experts/Logs/
+/MQL5/Indicators/Logs/
